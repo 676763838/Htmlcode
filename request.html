@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="zh-CN">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -153,7 +154,8 @@
             font-size: 15px;
         }
 
-        th, td {
+        th,
+        td {
             padding: 12px 16px;
             text-align: left;
             border-bottom: 1px solid #e2e8f0;
@@ -195,7 +197,8 @@
             margin: 12px 0;
         }
 
-        ul, ol {
+        ul,
+        ol {
             margin: 12px 0 12px 24px;
         }
 
@@ -236,6 +239,7 @@
         }
     </style>
 </head>
+
 <body>
     <div class="container">
         <h1>🐍 Python Requests 库</h1>
@@ -266,7 +270,7 @@
 
         <h2>二、安装 Requests</h2>
         <p>在命令行中输入以下命令：</p>
-        
+
         <div class="code-block">
             <span class="code-line">pip install requests</span>
         </div>
@@ -296,7 +300,8 @@
         <div class="code-block">
             <span class="code-line"><span class="keyword">import</span> requests</span>
             <span class="code-line"></span>
-            <span class="code-line">response = requests.<span class="keyword">get</span>(<span class="param">"https://www.example.com"</span>)</span>
+            <span class="code-line">response = requests.<span class="keyword">get</span>(<span
+                    class="param">"https://www.example.com"</span>)</span>
             <span class="code-line"></span>
             <span class="code-line"><span class="output">print</span>(response.status_code)</span>
         </div>
@@ -323,13 +328,13 @@
             <span class="code-line"><span class="keyword">import</span> requests</span>
             <span class="code-line"></span>
             <span class="code-line"><span class="param">params</span> = {</span>
-            <span class="code-line">    <span class="param">"city"</span>: <span class="param">"北京"</span>,</span>
-            <span class="code-line">    <span class="param">"days"</span>: <span class="param">3</span></span>
+            <span class="code-line"> <span class="param">"city"</span>: <span class="param">"北京"</span>,</span>
+            <span class="code-line"> <span class="param">"days"</span>: <span class="param">3</span></span>
             <span class="code-line">}</span>
             <span class="code-line"></span>
             <span class="code-line">response = requests.<span class="keyword">get</span>(</span>
-            <span class="code-line">    <span class="param">"https://api.example.com/weather"</span>,</span>
-            <span class="code-line">    <span class="param">params</span>=params</span>
+            <span class="code-line"> <span class="param">"https://api.example.com/weather"</span>,</span>
+            <span class="code-line"> <span class="param">params</span>=params</span>
             <span class="code-line">)</span>
         </div>
 
@@ -346,13 +351,14 @@
             <span class="code-line"><span class="keyword">import</span> requests</span>
             <span class="code-line"></span>
             <span class="code-line"><span class="param">data</span> = {</span>
-            <span class="code-line">    <span class="param">"username"</span>: <span class="param">"xiaoming"</span>,</span>
-            <span class="code-line">    <span class="param">"password"</span>: <span class="param">"123456"</span></span>
+            <span class="code-line"> <span class="param">"username"</span>: <span
+                    class="param">"xiaoming"</span>,</span>
+            <span class="code-line"> <span class="param">"password"</span>: <span class="param">"123456"</span></span>
             <span class="code-line">}</span>
             <span class="code-line"></span>
             <span class="code-line">response = requests.<span class="keyword">post</span>(</span>
-            <span class="code-line">    <span class="param">"https://api.example.com/login"</span>,</span>
-            <span class="code-line">    <span class="param">data</span>=data</span>
+            <span class="code-line"> <span class="param">"https://api.example.com/login"</span>,</span>
+            <span class="code-line"> <span class="param">data</span>=data</span>
             <span class="code-line">)</span>
         </div>
 
@@ -415,20 +421,25 @@
         <div class="code-block">
             <span class="code-line"><span class="keyword">import</span> requests</span>
             <span class="code-line"></span>
-            <span class="code-line">response = requests.<span class="keyword">get</span>(<span class="param">"https://www.example.com"</span>)</span>
+            <span class="code-line">response = requests.<span class="keyword">get</span>(<span
+                    class="param">"https://www.example.com"</span>)</span>
             <span class="code-line"></span>
-            <span class="code-line"><span class="output">print</span>(response.status_code)  <span class="comment"># 打印状态码</span></span>
-            <span class="code-line"><span class="output">print</span>(response.text)         <span class="comment"># 打印网页内容</span></span>
+            <span class="code-line"><span class="output">print</span>(response.status_code) <span class="comment">#
+                    打印状态码</span></span>
+            <span class="code-line"><span class="output">print</span>(response.text) <span class="comment">#
+                    打印网页内容</span></span>
         </div>
 
         <h3>示例：解析 JSON 数据</h3>
         <div class="code-block">
             <span class="code-line"><span class="keyword">import</span> requests</span>
             <span class="code-line"></span>
-            <span class="code-line">response = requests.<span class="keyword">get</span>(<span class="param">"https://api.example.com/user"</span>)</span>
+            <span class="code-line">response = requests.<span class="keyword">get</span>(<span
+                    class="param">"https://api.example.com/user"</span>)</span>
             <span class="code-line"></span>
             <span class="code-line">data = response.<span class="keyword">json</span>()</span>
-            <span class="code-line"><span class="output">print</span>(data[<span class="param">"name"</span>])  <span class="comment"># 打印用户名字</span></span>
+            <span class="code-line"><span class="output">print</span>(data[<span class="param">"name"</span>]) <span
+                    class="comment"># 打印用户名字</span></span>
         </div>
 
         <div class="annotation annotation-purple">
@@ -503,13 +514,15 @@
             <span class="code-line"><span class="keyword">import</span> requests</span>
             <span class="code-line"></span>
             <span class="code-line"><span class="param">headers</span> = {</span>
-            <span class="code-line">    <span class="param">"User-Agent"</span>: <span class="param">"Mozilla/5.0"</span>,</span>
-            <span class="code-line">    <span class="param">"Accept"</span>: <span class="param">"application/json"</span></span>
+            <span class="code-line"> <span class="param">"User-Agent"</span>: <span
+                    class="param">"Mozilla/5.0"</span>,</span>
+            <span class="code-line"> <span class="param">"Accept"</span>: <span
+                    class="param">"application/json"</span></span>
             <span class="code-line">}</span>
             <span class="code-line"></span>
             <span class="code-line">response = requests.<span class="keyword">get</span>(</span>
-            <span class="code-line">    <span class="param">"https://api.example.com/data"</span>,</span>
-            <span class="code-line">    <span class="param">headers</span>=headers</span>
+            <span class="code-line"> <span class="param">"https://api.example.com/data"</span>,</span>
+            <span class="code-line"> <span class="param">headers</span>=headers</span>
             <span class="code-line">)</span>
         </div>
 
@@ -533,8 +546,8 @@
             <span class="code-line"><span class="keyword">import</span> requests</span>
             <span class="code-line"></span>
             <span class="code-line">response = requests.<span class="keyword">get</span>(</span>
-            <span class="code-line">    <span class="param">"https://www.example.com"</span>,</span>
-            <span class="code-line">    <span class="param">timeout</span>=<span class="param">10</span></span>
+            <span class="code-line"> <span class="param">"https://www.example.com"</span>,</span>
+            <span class="code-line"> <span class="param">timeout</span>=<span class="param">10</span></span>
             <span class="code-line">)</span>
         </div>
 
@@ -552,23 +565,26 @@
             <span class="code-line"></span>
             <span class="code-line"><span class="comment"># 设置请求头</span></span>
             <span class="code-line"><span class="param">headers</span> = {</span>
-            <span class="code-line">    <span class="param">"User-Agent"</span>: <span class="param">"Mozilla/5.0"</span></span>
+            <span class="code-line"> <span class="param">"User-Agent"</span>: <span
+                    class="param">"Mozilla/5.0"</span></span>
             <span class="code-line">}</span>
             <span class="code-line"></span>
             <span class="code-line"><span class="comment"># 发送 GET 请求</span></span>
             <span class="code-line">response = requests.<span class="keyword">get</span>(</span>
-            <span class="code-line">    <span class="param">"https://api.github.com"</span>,</span>
-            <span class="code-line">    <span class="param">headers</span>=headers,</span>
-            <span class="code-line">    <span class="param">timeout</span>=<span class="param">10</span></span>
+            <span class="code-line"> <span class="param">"https://api.github.com"</span>,</span>
+            <span class="code-line"> <span class="param">headers</span>=headers,</span>
+            <span class="code-line"> <span class="param">timeout</span>=<span class="param">10</span></span>
             <span class="code-line">)</span>
             <span class="code-line"></span>
             <span class="code-line"><span class="comment"># 检查是否成功</span></span>
-            <span class="code-line"><span class="keyword">if</span> response.status_code == <span class="param">200</span>:</span>
-            <span class="code-line">    <span class="output">print</span>(<span class="param">"请求成功！"</span>)</span>
-            <span class="code-line">    data = response.<span class="keyword">json</span>()</span>
-            <span class="code-line">    <span class="output">print</span>(data)</span>
+            <span class="code-line"><span class="keyword">if</span> response.status_code == <span
+                    class="param">200</span>:</span>
+            <span class="code-line"> <span class="output">print</span>(<span class="param">"请求成功！"</span>)</span>
+            <span class="code-line"> data = response.<span class="keyword">json</span>()</span>
+            <span class="code-line"> <span class="output">print</span>(data)</span>
             <span class="code-line"><span class="keyword">else</span>:</span>
-            <span class="code-line">    <span class="output">print</span>(<span class="param">"请求失败，状态码："</span>, response.status_code)</span>
+            <span class="code-line"> <span class="output">print</span>(<span class="param">"请求失败，状态码："</span>,
+                response.status_code)</span>
         </div>
 
         <div class="annotation annotation-purple">
@@ -621,4 +637,5 @@
         </div>
     </div>
 </body>
+
 </html>
